@@ -1,3 +1,144 @@
+Textbook & Notebook Index / 教科書・実習対応表
+公式サイト · 公式PDF
+対象：Applied Causal Inference Powered by ML and AI, Version 0.1.2 (May 3, 2026).
+ページ番号は本文表記。PDFビューアでは +10 ページ。公式PDFリンクは当該版を前提とする。
+Notebook番号と掲載ページはPDFの記載・埋め込みリンクに基づく。関連節は内容に基づく参考対応。
+「追加」はPDFに独立したNotebook番号がない関連ファイル。
+RはR MarkdownとR Notebookの両方を掲載。
+Chapter Index / 章一覧
+Chapter	内容	開始ページ	Folder
+Ch. 0	因果推論とAIの概要	p. 4	—
+Ch. 1	線形回帰による予測と推論	p. 11	PM1
+Ch. 2	ランダム化比較試験	p. 43	CM1
+Ch. 3	高次元線形回帰	p. 69	PM2
+Ch. 4	高次元モデルの統計的推論	p. 105	PM2
+Ch. 5	条件付き無視可能性	p. 132	—
+Ch. 6	線形構造方程式	p. 152	CM2
+Ch. 7	DAGと非線形構造方程式	p. 172	CM3
+Ch. 8	非線形回帰	p. 200	PM3
+Ch. 9	非線形モデルの統計的・因果推論（DML）	p. 237	PM4
+Ch. 10	特徴量エンジニアリング	p. 277	PM5
+Ch. 11	DAG・Good and Bad Controls	p. 309	CM3
+Ch. 12	未観測交絡・操作変数・代理変数	p. 327	AC1
+Ch. 13	IV・代理変数モデルのDMLと弱識別	p. 356	AC2
+Ch. 14	異質な処置効果の統計的推論	p. 376	T
+Ch. 15	異質な処置効果の推定と検証	p. 397	T
+Ch. 16	差の差法	p. 460	T
+Ch. 17	回帰不連続デザイン	p. 479	T
+<a id="chapter-0"></a>
+Chapter 0 — 因果推論とAIの概要
+本文開始：p. 4
+専用Notebookの記載なし。
+Core Material / 基礎編
+<a id="chapter-1"></a>
+Chapter 1 — 線形回帰による予測と推論
+本文開始：p. 11 · Folder: PM1
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+1.8.1	1.5	p. 36	賃金予測	Python	Rmd	R
+1.8.2	1.5	p. 37	賃金格差	Python	Rmd	R
+1.8.3	1.3	p. 37	過学習	Python	Rmd	R
+<a id="chapter-2"></a>
+Chapter 2 — ランダム化比較試験
+本文開始：p. 43 · Folder: CM1
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+2.6.1	2.1	p. 62	ワクチンRCT	Python	Rmd	R
+2.6.2	2.2	p. 62	再就職ボーナスRCT	Python	Rmd	R
+追加	2.2	—	精度向上のシミュレーション	Python	Rmd	R
+<a id="chapter-3"></a>
+Chapter 3 — 高次元線形回帰
+本文開始：p. 69 · Folder: PM2
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+3.6.1	3.1–3.3	p. 91	正則化回帰	Python	Rmd	R
+3.6.2	3.4	p. 92	賃金予測	Python	Rmd	R
+<a id="chapter-4"></a>
+Chapter 4 — 高次元モデルの統計的推論
+本文開始：p. 105 · Folder: PM2
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+4.8.1	4.3	p. 125	直交化と非直交化の比較	Python	Rmd	R
+4.8.2	4.3	p. 125	厳密なスパース性での比較	Python	Rmd	R
+4.8.3	4.2	p. 125	経済成長の収束仮説とDouble Lasso	Python	Rmd	R
+4.8.4	4.4	p. 125	異質な賃金格差	Python	Rmd	R
+<a id="chapter-5"></a>
+Chapter 5 — 条件付き無視可能性
+本文開始：p. 132
+専用Notebookの記載なし。
+<a id="chapter-6"></a>
+Chapter 6 — 線形構造方程式
+本文開始：p. 152 · Folder: CM2
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+6.6.1	6.3	p. 166	コライダーバイアス	Python	Rmd	R
+<a id="chapter-7"></a>
+Chapter 7 — DAGと非線形構造方程式
+本文開始：p. 172 · Folder: CM3
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+7.7.1	7.3–7.4, 11.1	p. 191	DAG I：pgmpy / DAGitty	Python	Rmd	R
+7.7.2	7.4, 11.A	p. 191	DAG II：dosearch	Python	Rmd	R
+<a id="chapter-8"></a>
+Chapter 8 — 非線形回帰
+本文開始：p. 200 · Folder: PM3
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+8.10.1	8.4–8.5	p. 231	機械学習による賃金予測	Python	Rmd	R
+8.10.2	8.2–8.3	p. 231	RF・NNによる関数近似	Python	Rmd	R
+<a id="chapter-9"></a>
+Chapter 9 — 非線形モデルの統計的・因果推論（DML）
+本文開始：p. 237 · Folder: PM4
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+9.6.1	9.2	p. 270	銃保有と殺人率のDML	Python	Rmd	R
+9.6.2	7.2, 9.3	p. 270	401(k)のDAGによる識別	Python	Rmd	R
+9.6.3	9.3	p. 270	401(k)加入資格と金融資産	Python	Rmd	R
+9.6.4	9.2	p. 270	経済成長の部分線形DML	Python	Rmd	R
+<a id="chapter-10"></a>
+Chapter 10 — 特徴量エンジニアリング
+本文開始：p. 277 · Folder: PM5
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+10.8.1	10.2	p. 303	オートエンコーダ	Python	Rmd	R
+10.8.2	10.4	p. 304	BERTによる埋め込み	Python	—	—
+Topics / 発展編
+<a id="chapter-11"></a>
+Chapter 11 — DAG・Good and Bad Controls
+本文開始：p. 309 · Folder: CM3
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+11.4.1	11.1–11.3	p. 322	DAG（7.7.1と同一）	Python	Rmd	R
+<a id="chapter-12"></a>
+Chapter 12 — 未観測交絡・操作変数・代理変数
+本文開始：p. 327 · Folder: AC1
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+12.7.1	12.2	p. 346	未観測交絡のDML感度分析	Python	Rmd	R
+12.7.2	12.5	p. 346	線形代理変数と出生体重	Python	Rmd	R
+<a id="chapter-13"></a>
+Chapter 13 — IV・代理変数モデルのDMLと弱識別
+本文開始：p. 356 · Folder: AC2
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+13.5.1	13.3	p. 372	弱い操作変数	Python	Rmd	R
+13.5.2	13.1, 13.3	p. 372	部分線形IVと経済成長	Python	Rmd	R
+13.5.3	13.2	p. 372	401(k)参加のLATE	Python	Rmd	R
+<a id="chapter-14"></a>
+Chapter 14 — 異質な処置効果の統計的推論
+本文開始：p. 376 · Folder: T
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+14.4.1	14.2	p. 394	DMLによるCATE	—	Rmd	R
+14.4.2	14.2–14.3	p. 394	CATEの推論	Python	—	—
+<a id="chapter-15"></a>
+Chapter 15 — 異質な処置効果の推定と検証
+本文開始：p. 397 · Folder: T
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+追加	15.1–15.5	—	CATEの推定・検証	Python	—	—
+<a id="chapter-16"></a>
+Chapter 16 — 差の差法
+本文開始：p. 460 · Folder: T
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+16.6.1	16.4	p. 473	最低賃金のDiD	Python	Rmd	R
+<a id="chapter-17"></a>
+Chapter 17 — 回帰不連続デザイン
+本文開始：p. 479 · Folder: T
+Notebook	関連節（参考）	掲載ページ	内容	Python	R Markdown	R Notebook
+17.6.1	17.4	p. 492	ProgresaのRDD	Python	Rmd	R
+Resources / 関連資料
+Data
+Python requirements
+Deprecated notebooks
+---
+
 # Applied Causal ML Notebooks
 
 If you are facing difficulties running a notebook on your environment, try installing the packages in the requirements.txt file of the repo.
